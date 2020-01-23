@@ -1,6 +1,0 @@
-
-Firewall Wiki
-
-[[name]]
-
-test
